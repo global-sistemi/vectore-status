@@ -4,25 +4,27 @@
     "url": "https://api.vectore.cloud/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.vectore.cloud.ico",
     "slug": "api-gateway",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.66%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 440,
     "timeDay": 591,
-    "timeWeek": 458,
-    "timeMonth": 429,
+    "timeWeek": 463,
+    "timeMonth": 427,
     "timeYear": 440,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-20": 5
+    }
   },
   {
     "name": "Admin SPA",
     "url": "https://admin.vectore.cloud",
     "icon": "https://icons.duckduckgo.com/ip3/admin.vectore.cloud.ico",
     "slug": "admin-spa",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
@@ -30,8 +32,8 @@
     "uptimeYear": "100.00%",
     "time": 1454,
     "timeDay": 1669,
-    "timeWeek": 1510,
-    "timeMonth": 1402,
+    "timeWeek": 1519,
+    "timeMonth": 1399,
     "timeYear": 1454,
     "dailyMinutesDown": {}
   }
