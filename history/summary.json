@@ -4,19 +4,19 @@
     "url": "https://api.vectore.cloud/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.vectore.cloud.ico",
     "slug": "api-gateway",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.66%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "100.00%",
+    "status": "up",
+    "uptime": "99.99%",
+    "uptimeDay": "98.37%",
+    "uptimeWeek": "99.77%",
+    "uptimeMonth": "99.95%",
+    "uptimeYear": "99.99%",
     "time": 440,
-    "timeDay": 591,
-    "timeWeek": 463,
+    "timeDay": 420,
+    "timeWeek": 458,
     "timeMonth": 427,
     "timeYear": 440,
     "dailyMinutesDown": {
-      "2026-12-20": 5
+      "2026-12-20": 24
     }
   },
   {
@@ -24,17 +24,19 @@
     "url": "https://admin.vectore.cloud",
     "icon": "https://icons.duckduckgo.com/ip3/admin.vectore.cloud.ico",
     "slug": "admin-spa",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "up",
+    "uptime": "99.99%",
+    "uptimeDay": "98.70%",
+    "uptimeWeek": "99.81%",
+    "uptimeMonth": "99.96%",
+    "uptimeYear": "99.99%",
     "time": 1454,
-    "timeDay": 1669,
-    "timeWeek": 1519,
+    "timeDay": 1396,
+    "timeWeek": 1504,
     "timeMonth": 1399,
     "timeYear": 1454,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-20": 19
+    }
   }
 ]
